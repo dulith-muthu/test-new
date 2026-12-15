@@ -8,6 +8,8 @@ A simple, zero-dependency test web application with:
 - `localStorage` persistence
 - Built-in Node.js static server and unit tests (`node --test`)
 
+- test
+
 ## Run locally
 
 ```bash
