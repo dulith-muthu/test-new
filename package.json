@@ -1,0 +1,12 @@
+{
+  "name": "test-new",
+  "version": "1.0.0",
+  "description": "A simple, zero-dependency test web app with counter, task checklist, theme toggle, and built-in Node static server and tests.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "keywords": ["web-app", "test", "vanilla-js"],
+  "license": "MIT"
+}

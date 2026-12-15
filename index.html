@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Web App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Test Web App</h1>
+        <p class="subtitle">Simple interactive counter &amp; task playground</p>
+      </div>
+      <button id="theme-toggle" class="btn btn-secondary" type="button" aria-label="Toggle color theme">
+        Dark mode
+      </button>
+    </header>
+
+    <section class="card" aria-labelledby="counter-heading">
+      <h2 id="counter-heading">Counter</h2>
+      <div class="counter-row">
+        <button id="decrement-btn" class="btn btn-secondary" type="button" aria-label="Decrease counter">-</button>
+        <output id="counter-value" class="counter-value" aria-live="polite">0</output>
+        <button id="increment-btn" class="btn btn-primary" type="button" aria-label="Increase counter">+</button>
+        <button id="reset-btn" class="btn btn-ghost" type="button">Reset</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="tasks-heading">
+      <div class="section-header">
+        <h2 id="tasks-heading">Tasks</h2>
+        <span id="task-summary" class="badge">0 / 0 done</span>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Add a test task..."
+          autocomplete="off"
+          maxlength="120"
+          required
+        />
+        <button class="btn btn-primary" type="submit">Add</button>
+      </form>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+      <div class="card-footer">
+        <button id="clear-completed-btn" class="btn btn-ghost" type="button">Clear completed</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
